@@ -39,7 +39,7 @@ Note: HTB's official page describes the flag requirement as a "minimum point thr
 - A report template is provided. The HTB template for SysReptor is also accepted.
 - Results usually arrive within 20 business days.
 - If you do not upload the report in time, the voucher expires and you do not get a second attempt.
-- If you fail, you get feedback. You must start the retake within 14 days of the feedback. The retake lasts 10 days.
+- You get feedback whether you pass or fail. If you fail, you must start the retake within 14 days of the feedback. The retake lasts 10 days.
 - The certificate does not expire.
 
 **AI rule:** Under the official policy, you must not write the report with AI. You must not send exam targets or exam data to AI. Asking about syntax or commands is allowed.

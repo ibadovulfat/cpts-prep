@@ -39,7 +39,7 @@ Qeyd: HTB-nin rəsmi səhifəsi flag sayını "minimum point threshold" kimi iza
 - Report template verilir. SysReptor-un HTB template-i də qəbul edilir.
 - Nəticə adətən 20 iş günü ərzində elan olunur.
 - Hesabatı vaxtında yükləməsən, voucher bitir və ikinci cəhd verilmir.
-- Uğursuz olsan, feedback verilir. Retake-i feedback-dən sonra 14 gün içində başlatmalısan. Retake 10 gün davam edir.
+- İmtahandan keçsən də, keçməsən də feedback verilir. Uğursuz olsan, retake-i feedback-dən sonra 14 gün içində başlatmalısan. Retake 10 gün davam edir.
 - Sertifikatın müddəti bitmir.
 
 **AI qaydası:** Rəsmi siyasətə görə, hesabatı AI yazmamalıdır. Exam hədəflərini və məlumatlarını AI-ya vermək də qadağandır. Sintaksis və ya əmr haqqında soruşmaq icazəlidir.
