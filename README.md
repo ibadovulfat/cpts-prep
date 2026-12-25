@@ -55,6 +55,7 @@ More lab notes can be added later as separate files, in both languages.
 
 - [HTB CPTS certification](https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist)
 - [Penetration Tester path](https://academy.hackthebox.com/path/preview/penetration-tester)
+- [HTB CPTS sample report](https://docs.sysreptor.com/assets/reports/HTB-CPTS-Report.pdf)
 - [SysReptor](https://docs.sysreptor.com/)
 
 ## Links
