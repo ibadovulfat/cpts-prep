@@ -17,7 +17,7 @@ Hesabat ingilis dilində yazılır. Müştəri sizin işinizlə, hər beş dəqi
 
 Hesabatı laboratoriya bağlanana qədər yazmasanız, sonra onu ekran görüntülərindən və yaddaşdan yenidən qurmalı olacaqsınız. Kiçik detallar məhz o vaxt itir, halbuki hesabatı inandırıcı edən elə həmin detallardır.
 
-## Yoxlamadan keçən hesabat nə kimi görünür
+## Yoxlamadan keçən doğru hesabat belə olsun
 
 - Nömrəli şəkillər, hər biri izahlı başlıqla
 - Markdown kod bloklarında əmrlər, prompt və çıxışla birlikdə

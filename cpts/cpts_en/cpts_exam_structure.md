@@ -17,7 +17,7 @@ The report itself is written in English. A client should be able to act on your 
 
 If you leave the report until after the lab is closed, you'll have to rebuild it from screenshots and memory. The small details get lost right there, and those are the details that make the report believable.
 
-## What a passing report looks like
+## What a report that passes review should look like
 
 - Numbered figures, each with a descriptive caption
 - Commands in Markdown code blocks, with the prompt and the output
