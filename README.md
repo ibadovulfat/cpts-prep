@@ -10,6 +10,12 @@ I made this repo because the information is scattered. The exam format is in one
 
 CPTS is HTB Academy's hands-on, intermediate-level penetration testing certification. The exam is a 10-day black-box test against web, external, and internal Active Directory targets. You collect flags and write a commercial-grade report. The report is part of the exam, not an afterthought.
 
+## Certificate
+
+![HTB CPTS certificate - Ulfat Ibadov](assets/cpts-certificate.jpg)
+
+HTB Certified Penetration Testing Specialist, earned 24 December 2026.
+
 ## What is inside
 
 | Topic | English | Azerbaijani |
@@ -50,3 +56,10 @@ More lab notes can be added later as separate files, in both languages.
 - [HTB CPTS certification](https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist)
 - [Penetration Tester path](https://academy.hackthebox.com/path/preview/penetration-tester)
 - [SysReptor](https://docs.sysreptor.com/)
+
+## Links
+
+- **LinkedIn:** [ibadovulfat](https://www.linkedin.com/in/ibadovulfat/)
+- **Portfolio:** [about.surf](https://about.surf)
+- **Shadowlab:** [shadowlab.about.surf](https://shadowlab.about.surf)
+- **Learn:** [learn.about.surf](https://learn.about.surf)
