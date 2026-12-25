@@ -1,5 +1,7 @@
 # CPTS Prep
 
+*HTB Certified Penetration Testing Specialist preparation notes*
+
 This is my personal preparation repo for the HTB Certified Penetration Testing Specialist (CPTS) exam. I passed the exam, and this is the material I used along the way: what CPTS is, how I prepared, the labs and tools I touched, and the report structure that got my report through review.
 
 I made this repo because the information is scattered. The exam format is in one place, the path requirements are in another, the labs are somewhere else, and the report rules are in the feedback. This repo puts the parts I actually used in one place.
