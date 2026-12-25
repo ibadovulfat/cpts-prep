@@ -11,7 +11,7 @@ I used these tools during the CPTS exam. They are grouped by the job they did.
 | Exploitation | Metasploit (msfconsole, Meterpreter) |
 | Active Directory and Windows | Impacket, Mimikatz, bloodyAD, Inveigh, ldapsearch, nltest, smbclient, xfreerdp, PowerShell |
 | Pivoting | ssh, sshuttle, ligolo-ng, nc |
-| Credential access | Hashcat, John the Ripper, axcrypt2john, office2john, ansible2john, ansible-vault, onenote-tool |
+| Credential access | Hashcat, John the Ripper |
 | File transfer and supporting tools | scp, python3, docker, git |
 | Reporting | SysReptor |
 

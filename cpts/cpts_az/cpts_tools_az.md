@@ -11,7 +11,7 @@ CPTS imtahanında bu alətləri istifadə etmişəm. Onlar yerinə yetirdikləri
 | Exploitation | Metasploit (msfconsole, Meterpreter) |
 | Active Directory və Windows | Impacket, Mimikatz, bloodyAD, Inveigh, ldapsearch, nltest, smbclient, xfreerdp, PowerShell |
 | Pivoting | ssh, sshuttle, ligolo-ng, nc |
-| Credential access | Hashcat, John the Ripper, axcrypt2john, office2john, ansible2john, ansible-vault, onenote-tool |
+| Credential access | Hashcat, John the Ripper |
 | File transfer və köməkçi alətlər | scp, python3, docker, git |
 | Reporting | SysReptor |
 
