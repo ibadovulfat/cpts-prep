@@ -52,6 +52,10 @@ The four labs are Mythical, Puppet, Dante, and Offshore. Mythical and Puppet are
 
 Mythical and Puppet are great. I included them because I solved them myself. They are free, so they give you experience without paying.
 
+You can also work on the Zephyr Pro Lab. It is included in HTB PRO and is more focused on Active Directory.
+
+**Note:** The real exam is structured like a Pro Lab. That is why I recommend doing Pro Labs.
+
 HTB PRO costs $49 per month or $490 per year. It includes full VIP+ access and 10 flagship Pro Labs. The CPTS exam voucher is separate.
 
 | Lab | Access | Difficulty | Machines | Flags | CPE | Focus |

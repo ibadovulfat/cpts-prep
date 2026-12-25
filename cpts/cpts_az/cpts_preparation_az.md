@@ -52,6 +52,10 @@ Bu 4 lab Mythical, Puppet, Dante və Offshore-dur. Mythical ilə Puppet pulsuz m
 
 Mythical və Puppet əladır. Onları ona görə salmışam ki, özüm həll etmişəm. Pulsuzdurlar, ona görə də ödəniş etmədən təcrübə qazandırırlar.
 
+Zephyr Pro Lab-ı da işləyə bilərsiniz. O, HTB PRO-ya daxildir və daha çox Active Directory-yə fokuslanır.
+
+**Qeyd:** Real imtahan Pro Lab strukturuna uyğundur. Ona görə sizə Pro Labs işləməyi məsləhət görürəm.
+
 HTB PRO ayda $49 və ya ildə $490-dır. İçində tam VIP+ və 10 flagship Pro Lab var. CPTS exam voucher-i ayrıdır.
 
 | Lab | Giriş | Çətinlik | Maşın | Flag | CPE | Fokus |
