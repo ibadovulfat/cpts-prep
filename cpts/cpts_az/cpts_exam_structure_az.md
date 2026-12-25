@@ -15,7 +15,7 @@ Bu, HTB Certified Penetration Testing Specialist (CPTS) imtahan hesabatı üçü
 
 Hesabat ingilis dilində yazılır. Müştəri sizin işinizlə, hər beş dəqiqədən bir zəng etmədən hərəkət edə bilməlidir.
 
-Hesabatı laboratoriya bağlandıqdan sonra yazmağı gözləsəniz, onu ekran görüntülərindən və yaddaşdan yenidən qurmalı olacaqsınız. Detallar məhz orada itir.
+Hesabatı laboratoriya bağlanana qədər yazmasanız, sonra onu ekran görüntülərindən və yaddaşdan yenidən qurmalı olacaqsınız. Kiçik detallar məhz o vaxt itir, halbuki hesabatı inandırıcı edən elə həmin detallardır.
 
 ## Yoxlamadan keçən hesabat nə kimi görünür
 

@@ -15,7 +15,7 @@ This is a working guide to the HTB Certified Penetration Testing Specialist (CPT
 
 The report itself is written in English. A client should be able to act on your work without calling you every five minutes.
 
-If you wait until the lab closes to write the report, you are gonna be rebuilding it from screenshots and memory. That is where the details go.
+If you leave the report until after the lab is closed, you'll have to rebuild it from screenshots and memory. The small details get lost right there, and those are the details that make the report believable.
 
 ## What a passing report looks like
 
