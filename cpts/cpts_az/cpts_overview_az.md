@@ -8,7 +8,7 @@ CPTS, Hack The Box-un **HTB Certified Penetration Testing Specialist** sertifika
 
 Flag-lər yalnız lab hissəsini keçir. Hesabat standarta uyğun deyilsə, nəticə yenə uğursuz ola bilər.
 
-## Əsas rəqəmlər
+## Əsas məlumat
 
 | Məsələ | Məlumat |
 |---|---|

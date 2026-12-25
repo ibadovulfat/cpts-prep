@@ -8,7 +8,7 @@ There are no multiple-choice questions. You do a real penetration test against a
 
 Flags only cover the lab part. If the report does not meet the standard, you can still fail.
 
-## Key numbers
+## Key information
 
 | Item | Detail |
 |---|---|
