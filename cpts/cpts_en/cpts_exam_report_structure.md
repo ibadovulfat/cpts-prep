@@ -11,7 +11,7 @@ This is a working guide to the HTB Certified Penetration Testing Specialist (CPT
 - Read the structure before the exam so you know what evidence to collect while you work.
 - During the exam, write each finding page while the terminal is still on your screen.
 - Before you submit, run the checklist at the end.
-- The Azerbaijani version is here: [cpts_exam_structure_az.md](../cpts_az/cpts_exam_structure_az.md).
+- The Azerbaijani version is here: [cpts_exam_report_structure_az.md](../cpts_az/cpts_exam_report_structure_az.md).
 
 The report itself is written in English. A client should be able to act on your work without calling you every five minutes.
 

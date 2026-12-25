@@ -11,7 +11,7 @@ Bu, HTB Certified Penetration Testing Specialist (CPTS) imtahan hesabatı üçü
 - İmtahandan əvvəl strukturu oxuyun ki, işləyərkən hansı sübutları toplayacağınızı biləsiniz.
 - İmtahan zamanı hər finding səhifəsini terminal hələ ekranda ikən yazın.
 - Təqdim etməzdən əvvəl sonda yerləşən yoxlama siyahısından keçin.
-- İngiliscə versiya: [cpts_exam_structure.md](../cpts_en/cpts_exam_structure.md).
+- İngiliscə versiya: [cpts_exam_report_structure.md](../cpts_en/cpts_exam_report_structure.md).
 
 Hesabat ingilis dilində yazılır. Müştəri sizin işinizlə, hər beş dəqiqədən bir zəng etmədən hərəkət edə bilməlidir.
 

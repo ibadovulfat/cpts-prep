@@ -23,7 +23,7 @@ HTB Certified Penetration Testing Specialist, earned 24 December 2026.
 | CPTS overview, exam format, timing, cost | [cpts_overview.md](cpts/cpts_en/cpts_overview.md) | [cpts_overview_az.md](cpts/cpts_az/cpts_overview_az.md) |
 | Exam preparation, path, labs, Pro Labs, TryHackMe, PortSwigger | [cpts_preparation.md](cpts/cpts_en/cpts_preparation.md) | [cpts_preparation_az.md](cpts/cpts_az/cpts_preparation_az.md) |
 | VulnHub practice labs and cheatsheets | [vulnhub_labs.md](cpts/cpts_en/vulnhub_labs.md) | [vulnhub_labs_az.md](cpts/cpts_az/vulnhub_labs_az.md) |
-| Report structure, evidence, voice, feedback, SysReptor | [cpts_exam_structure.md](cpts/cpts_en/cpts_exam_structure.md) | [cpts_exam_structure_az.md](cpts/cpts_az/cpts_exam_structure_az.md) |
+| Report structure, evidence, voice, feedback, SysReptor | [cpts_exam_report_structure.md](cpts/cpts_en/cpts_exam_report_structure.md) | [cpts_exam_report_structure_az.md](cpts/cpts_az/cpts_exam_report_structure_az.md) |
 | Tools I used and tools from the official path | [cpts_tools.md](cpts/cpts_en/cpts_tools.md) | [cpts_tools_az.md](cpts/cpts_az/cpts_tools_az.md) |
 
 ## How to use this
@@ -43,13 +43,13 @@ cpts/
     cpts_overview.md
     cpts_preparation.md
     vulnhub_labs.md
-    cpts_exam_structure.md
+    cpts_exam_report_structure.md
     cpts_tools.md
   cpts_az/
     cpts_overview_az.md
     cpts_preparation_az.md
     vulnhub_labs_az.md
-    cpts_exam_structure_az.md
+    cpts_exam_report_structure_az.md
     cpts_tools_az.md
 ```
 
