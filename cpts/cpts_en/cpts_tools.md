@@ -15,7 +15,7 @@ I used these tools during the CPTS exam. They are grouped by the job they did.
 | File transfer and supporting tools | scp, python3, docker, git |
 | Reporting | SysReptor |
 
-## Tools from the official path that I did not use
+## Tools from the official path 
 
 The official Penetration Tester path also covers these tools. I am listing them separately so it is clear which ones were part of my own exam and which ones come from the official modules.
 
