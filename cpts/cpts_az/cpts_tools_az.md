@@ -15,7 +15,7 @@ CPTS imtahanında bu alətləri istifadə etmişəm. Onlar yerinə yetirdikləri
 | File transfer və köməkçi alətlər | scp, python3, docker, git |
 | Reporting | SysReptor |
 
-## Rəsmi path-də olub, mənim istifadə etmədiyim alətlər
+## Rəsmi path-də olan alətlər
 
 Rəsmi Penetration Tester path bu alətləri də əhatə edir. Onları ayrıca yazıram ki, hansının mənim imtahamda olduğu, hansının rəsmi modullardan gəldiyi aydın olsun.
 
